@@ -4,7 +4,7 @@
 
 Welcome to my professional portfolio!
 
-I am a Senior Business Analyst with approximately 10 years of professional experience spanning Digital Marketing, Product-related roles, and Business Analysis.
+I am a Senior Business Analyst with 10 years of professional experience spanning Digital Marketing, Product-related roles, and Business Analysis.
 
 Currently working at Pakistan Single Window (PSW), I contribute to digital transformation initiatives through business analysis, requirements engineering, enterprise system integrations, stakeholder collaboration, and business intelligence solutions.
 
