@@ -26,7 +26,7 @@ With an academic background in Computer Engineering and experience across busine
 ### 1. Digital Trade Facilitation
 Experience in business analysis and technology-enabled trade facilitation initiatives.
 
-### 2. PSW–ValidAP Integration
+### 2. Integration Project
 Contributed to the functional specification and business requirements for cross-platform integration.
 
 ### 3. Business Intelligence Dashboard Configuration
